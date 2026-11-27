@@ -36,12 +36,12 @@ export default function GiftsList() {
             url="https://www.mercadolivre.com.br/kit-nutri-rose-shampoo-250ml-cond-125ml-leave-in-30ml/p/MLB29721710#polycard_client=recommendations_pdp-p2p&reco_backend=ranker_compl_marketplace&reco_model=fallback_complementarios&reco_client=pdp-p2p&reco_item_pos=0&reco_backend_type=low_level&reco_id=a20d6495-70f5-4e30-9dd2-38752201840e&wid=MLB4683616331&sid=recos"
           />
           <GiftCard
-            giftName="Sandália Moleca"
+            giftName="Sandália Moleca - Tam 37"
             imgSrc="/images/image (4).png"
             url="https://www.mercadolivre.com.br/sandalia-moleca-tira-tripla-all-black-strass-flatform/up/MLBU5316095953?attributes=COLOR%3APreto%2CSIZE%3AMLBU5316095953&picker=true&quantity=1"
           />
           <GiftCard
-            giftName="Agenda Planejamento"
+            giftName="Agenda Planejamento 2027"
             imgSrc="/images/image (5).png"
             url="https://iscooldisc.com.br/produto/AGPDRUA007-A27/agenda-planejamento-1-dia-por-pagina-minimalista-marsala-2027"
           />
