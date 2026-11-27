@@ -1,6 +1,11 @@
+import { useEffect } from "react";
 import { GiftCard } from "../../components/GiftCard";
 
 export default function GiftsList() {
+  useEffect(() => {
+    document.title = "Presentes de Natal da Jubs | Lista de Desejos";
+  }, []);
+
   return (
     <div className="gifts-page">
       <img

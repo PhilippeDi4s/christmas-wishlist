@@ -1,6 +1,11 @@
+import { useEffect } from "react";
 import { Link } from "react-router";
 
 export default function Home() {
+  useEffect(() => {
+    document.title = "Amigo Secreto da Jubs | Natal";
+  }, []);
+
   return (
     <div className="home-page">
       <main className="home-panel">
